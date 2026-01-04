@@ -21,6 +21,7 @@
             <groupId>com.someco</groupId>
             <artifactId>ecmarchitect-tutorials-share</artifactId>
             <version>1.0-SNAPSHOT</version>
+            <type>amp</type>
         </dependency>
     </dependencies>
 
@@ -41,6 +42,7 @@
                             <outputDirectory>${project.build.directory}/extensions</outputDirectory>
                             <includeScope>runtime</includeScope>
                             <!-- IMPORTANT: if using amp dependencies only, add <includeTypes>amp</includeTypes> -->
+                            <includeTypes>amp</includeTypes>
                         </configuration>
                     </execution>
                 </executions>
