@@ -1,6 +1,36 @@
-# Alfresco AIO Project - SDK 4.11.0
+# Introduction
+This is a follow up of several tutorials on the Alfresco SDK AIO 4.12, which is based on Alfresco 25.2. 
 
-This is an All-In-One (AIO) project for Alfresco SDK 4.11.0.
+# Tutorials
+* [ECM architect alfresco developer series](https://ecmarchitect.com/alfresco-developer-series)
+* [Official tutorials](https://support.hyland.com/r/Alfresco/Alfresco-Content-Services/25.3/Alfresco-Content-Services/Tutorials)
+* [Official documentation](https://support.hyland.com/r/Alfresco/Alfresco-Content-Services/25.3/Alfresco-Content-Services/Tutorials)
+* [Alfresco SDK AIO docs](https://support.hyland.com/r/Alfresco/Alfresco-In-Process-SDK/4.12/Alfresco-In-Process-SDK/Install)
+* [Alfresco SDK AIO GITHUB docs](https://github.com/Alfresco/alfresco-sdk/tree/master/docs)
+* [Working with an AIO project](https://github.com/Alfresco/alfresco-sdk/blob/master/docs/working-with-generated-projects/working-with-aio.md)
+* [Working with AMPs](https://github.com/Alfresco/alfresco-sdk/blob/master/docs/advanced-topics/amps.md)
+* [How to write good tests](https://github.com/mockito/mockito/wiki/How-to-write-good-tests)
+* [Aikau tutorials](https://github.com/Alfresco/Aikau/blob/master/tutorial/chapters/About.md)
+* [ADF Tutorials](https://www.alfresco.com/abn/adf/docs/tutorials/) - This is for Alfresco content app, available for enterprise only.
+
+# Docs
+* [Maven dependecies repository](https://mvnrepository.com/)
+* [Alfresco SDK 3.0 Docs](https://docs.alfresco.com/content-services/5.2/develop/sdk/)
+* [Activiti Docs](https://support.hyland.com/r/Alfresco/Alfresco-Content-Services/25.3/Alfresco-Content-Services/Administer/Workflows/Process-definitions)
+* [Activiti developers guide](https://activiti.gitbook.io/activiti-7-developers-guide)
+* [Activiti Intellij setup](https://github.com/Activiti/Activiti)
+  * [Flowable plugin for intellij](https://github.com/valb3r/flowable-bpmn-intellij-plugin) 
+* [Workflow tutorial](https://www.youtube.com/watch?v=xNmPJtbj1yw)
+* [Alfresco Content app extension development](https://alfresco-content-app.netlify.app/#/features/side-navigation)
+
+# Alfresco Community installations
+* [Alfresco Docker installer](https://github.com/alfresco/alfresco-docker-installer)
+* [alf-cli](https://github.com/aborroy/alf-cli/)
+* [Alfresco community docker compose file](https://github.com/Alfresco/acs-deployment/blob/master/docker-compose/community-compose.yaml)
+
+# Alfresco AIO Project - SDK 4.12.0
+
+This is an All-In-One (AIO) project for Alfresco SDK 4.12.0.
 
 Run with `./run.sh build_start` or `./run.bat build_start` and verify that it
 
